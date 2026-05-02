@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/*.log
+
+# Model artifacts
+model/*.pkl
+model/*.json
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
